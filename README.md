@@ -21,7 +21,7 @@ The goal is to mimic the real-world workflows of **Active Directory (AD)** or **
 
 <img width="600" alt="User creation screenshot" src="https://github.com/user-attachments/assets/227a7889-7ebc-4e04-9955-e8f8f31c1846" />
 
-*(More screenshots available in the repo: user creation, DNS forwarder settings, offboarding)*
+
 
 ---
 
@@ -38,5 +38,4 @@ This project is a **lightweight demonstration** of those workflows, showing the 
 
 ---
 
-👔 **Keywords for ATS / Resume alignment:**  
-`Active Directory`, `User Provisioning`, `Onboarding`, `Offboarding`, `DNS Forwarder`, `Google Workspace`, `MFA (conceptual)`.  
+.  
